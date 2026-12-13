@@ -21,5 +21,5 @@ I specialize in software architecture for distributed enterprise systems in fina
 
 ## Books
 
-- [Hacking AI](https://www.morawa.at/detail/ISBN-9789365540093/Besiahgari-Dinesh/Hacking-AI)
+- [Hacking AI](https://books.google.com/books/about/Hacking_AI.html?id=WTqZ0QEACAAJ&source=kp_book_description)
 - [Ultimate Agentic AI for Event-Driven Architecture](https://orangeava.com/products/ultimate-agentic-ai-for-event-driven-architecture)
