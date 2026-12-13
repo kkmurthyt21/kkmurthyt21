@@ -2,9 +2,10 @@
 
 I specialize in software architecture for distributed enterprise systems in financial messaging, regulatory data, and critical infrastructure. My work focuses on data integrity, auditability, and service continuity. I build event-driven systems and develop agentic AI prototypes. I plan to apply these approaches to compliance workflows, including auditable data synchronization and automated exception triage.
 
-## Open-source contributions
+## Open-source contributions and peer review
 
-[grpc-java](https://github.com/grpc/grpc-java/pulls?q=is%3Apr+author%3Akkmurthyt21)
+- [grpc-java](https://github.com/grpc/grpc-java/pulls?q=is%3Apr+author%3Akkmurthyt21)
+- [SciPy Proceedings manuscript review](https://github.com/scipy-conference/scipy_proceedings/pull/1261#issuecomment-5564731599)
 
 ## Featured projects
 
