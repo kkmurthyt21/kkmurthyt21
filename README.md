@@ -5,6 +5,7 @@ I specialize in software architecture for distributed enterprise systems in fina
 ## Open-source contributions and peer review
 
 - [grpc-java](https://github.com/grpc/grpc-java/pulls?q=is%3Apr+author%3Akkmurthyt21)
+- [routing-controllers-openapi issue report](https://github.com/epiphone/routing-controllers-openapi/issues/155)
 - [SciPy Proceedings manuscript review](https://github.com/scipy-conference/scipy_proceedings/pull/1261#issuecomment-5564731599)
 - [JOSS peer review of CommaSuite (OpenAPI and AsyncAPI)](https://joss.theoj.org/papers/10.21105/joss.09069)
 
