@@ -4,8 +4,7 @@ I specialize in software architecture for distributed enterprise systems in fina
 
 ## Open-source contributions
 
-- **gRPC Java, merged October 2026.** Fixed proxy-selection error handling so an invalid Android proxy configuration reaches the DNS resolver's existing error path. [Proxy selection fix](https://github.com/grpc/grpc-java/pull/13053)
-- **gRPC Java, open.** Proposed a fix for Android Binder stream cleanup when flow control delays the final send. [Binder stream cleanup proposal](https://github.com/grpc/grpc-java/pull/13117)
+[grpc-java](https://github.com/grpc/grpc-java/pulls?q=is%3Apr+author%3Akkmurthyt21)
 
 ## Featured projects
 
