@@ -17,4 +17,8 @@ I specialize in software architecture for distributed enterprise systems in fina
 
 - **AWS Builder Center.** [Prevent Silent Failures Between AI Agents with Versioned Event Contracts on AWS](https://builder.aws.com/content/3Ivtw3UhZxxl2vzO4z293iDjLlL/prevent-silent-failures-between-ai-agents-with-versioned-event-contracts-on-aws)
 - **DZone.** [Why Low Latency Financial Systems Still Favor Determinism](https://dzone.com/articles/low-latency-financial-systems-favor-determinism)
-- **Book, co-author.** [Ultimate Agentic AI for Event-Driven Architecture](https://orangeava.com/products/ultimate-agentic-ai-for-event-driven-architecture)
+
+## Books
+
+- [Hacking AI](https://www.morawa.at/detail/ISBN-9789365540093/Besiahgari-Dinesh/Hacking-AI)
+- [Ultimate Agentic AI for Event-Driven Architecture](https://orangeava.com/products/ultimate-agentic-ai-for-event-driven-architecture)
