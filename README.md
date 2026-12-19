@@ -9,6 +9,8 @@ I specialize in software architecture for distributed enterprise systems in fina
 - [SciPy Proceedings manuscript review](https://github.com/scipy-conference/scipy_proceedings/pull/1261#issuecomment-5564731599)
 - [JOSS peer review of CommaSuite (OpenAPI and AsyncAPI)](https://joss.theoj.org/papers/10.21105/joss.09069)
 
+I’m currently exploring [Debezium](https://github.com/debezium/debezium), with a focus on change data capture and incremental snapshot performance.
+
 ## Featured projects
 
 - **Agent Event Contract Gate for AWS.** An EventBridge sample that validates versioned agent events, quarantines incompatible messages, and uses DynamoDB to prevent duplicate execution. [Repository](https://github.com/kkmurthyt21/agent-event-contract-gate-aws)
