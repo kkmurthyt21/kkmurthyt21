@@ -1,26 +1,35 @@
 # Krishna Kandi
 
-I specialize in software architecture for distributed enterprise systems in financial messaging, regulatory data, and critical infrastructure. My work focuses on data integrity, auditability, and service continuity. I build event-driven systems and develop agentic AI prototypes. I plan to apply these approaches to compliance workflows, including auditable data synchronization and automated exception triage.
+**Software architect and author · Distributed systems · Financial messaging**
 
-## Open-source contributions and peer review
+I’ve spent 20+ years building distributed systems. My work spans financial messaging, regulatory data, and critical infrastructure. I’m exploring how AI agents can recover from failures while keeping every decision traceable.
 
-- [grpc-java](https://github.com/grpc/grpc-java/pulls?q=is%3Apr+author%3Akkmurthyt21)
-- [routing-controllers-openapi issue report](https://github.com/epiphone/routing-controllers-openapi/issues/155)
-- [SciPy Proceedings manuscript review](https://github.com/scipy-conference/scipy_proceedings/pull/1261#issuecomment-5564731599)
-- [JOSS peer review of CommaSuite (OpenAPI and AsyncAPI)](https://joss.theoj.org/papers/10.21105/joss.09069)
-- [Debezium](https://github.com/debezium/debezium)
+## When AI agents retry
 
-## Featured projects
+**A payment goes through, but the agent never gets confirmation. What happens if it tries again?**
 
-- **Agent Event Contract Gate for AWS.** An EventBridge sample that validates versioned agent events, quarantines incompatible messages, and uses DynamoDB to prevent duplicate execution. [Repository](https://github.com/kkmurthyt21/agent-event-contract-gate-aws)
-- **When AI Agents Retry.** A Java demo that uses a mock payment workflow to show how durable state and idempotency prevent repeat execution and help reconcile uncertain outcomes. [Repository](https://github.com/kkmurthyt21/agent-retry-demo)
+[Run the Java demo](https://github.com/kkmurthyt21/agent-retry-demo#run-the-packaged-demo) to see how a workflow checks a saved receipt before repeating a payment. The scripted scenario runs locally with Java 17+ and no API key. Two payment proposals produce **one accepted mock payment**.
+
+## More projects
+
+| Project | What you can try |
+| --- | --- |
+| [Agent Event Contract Gate for AWS](https://github.com/kkmurthyt21/agent-event-contract-gate-aws) | Send the same event twice, then try an incompatible version. See how the gate handles duplicates and quarantines invalid events. |
+| [Real-Time Anomaly Detection](https://github.com/kkmurthyt21/rtad-microservices) | Use simulated microservice metrics to explore how an ensemble of three models detects anomalies. |
+
+## Books
+
+- [Hacking AI](https://www.google.com/books/edition/Hacking_AI/WTqZ0QEACAAJ?hl=en)
+- [Ultimate Agentic AI for Event-Driven Architecture](https://orangeava.com/products/ultimate-agentic-ai-for-event-driven-architecture)
 
 ## Selected writing
 
 - **AWS Builder Center.** [Prevent Silent Failures Between AI Agents with Versioned Event Contracts on AWS](https://builder.aws.com/content/3Ivtw3UhZxxl2vzO4z293iDjLlL/prevent-silent-failures-between-ai-agents-with-versioned-event-contracts-on-aws)
 - **DZone.** [Why Low Latency Financial Systems Still Favor Determinism](https://dzone.com/articles/low-latency-financial-systems-favor-determinism)
 
-## Books
+## Open-source contributions and peer review
 
-- [Hacking AI](https://www.google.com/books/edition/Hacking_AI/WTqZ0QEACAAJ?hl=en)
-- [Ultimate Agentic AI for Event-Driven Architecture](https://orangeava.com/products/ultimate-agentic-ai-for-event-driven-architecture)
+- **Documentation** · Setup guides for [Financial Agent Recovery](https://github.com/anjijava16/financial-agent-recovery/pull/1) and [Agent Event Contract Evolution](https://github.com/anjijava16/agent-event-contract-evolution/pull/1)
+- **Code and issues** · [gRPC Java pull requests](https://github.com/grpc/grpc-java/pulls?q=is%3Apr+author%3Akkmurthyt21) · [routing-controllers-openapi issue report](https://github.com/epiphone/routing-controllers-openapi/issues/155)
+- **Peer review** · [SciPy Proceedings manuscript](https://github.com/scipy-conference/scipy_proceedings/pull/1261#issuecomment-5564731599) · [CommaSuite for JOSS](https://joss.theoj.org/papers/10.21105/joss.09069)
+- **Related projects** · [Apache NiFi](https://github.com/apache/nifi) · [Debezium](https://github.com/debezium/debezium)
