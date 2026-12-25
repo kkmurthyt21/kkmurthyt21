@@ -2,9 +2,11 @@
 
 **Senior Software Engineer · Independent Researcher · Published Author**
 
+*Agentic AI · Distributed Systems · Event-Driven Architecture · Financial Messaging*
+
 I have 20+ years of experience building distributed systems, including a previous role as a Software Architect. My work spans financial messaging, regulatory data, and critical infrastructure.
 
-My independent research focuses on reliability and fault tolerance in event-driven AI systems. I study how agents can recover from failures, avoid duplicate actions, and keep decisions traceable.
+My independent research focuses on agentic AI reliability and failure recovery in multi-agent systems. I study how agents can resume work after a failure, avoid duplicate actions, and keep decisions traceable.
 
 ## When AI agents retry
 
