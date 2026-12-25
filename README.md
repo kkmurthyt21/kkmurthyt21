@@ -2,7 +2,7 @@
 
 **Senior Software Engineer · Independent Researcher · Published Author**
 
-*Agentic AI · Distributed Systems · Event-Driven Architecture · Financial Messaging*
+*Distributed Systems · Event-Driven Architecture · Financial Messaging · Agentic AI*
 
 I have 20+ years of experience building distributed systems, including a previous role as a Software Architect. My work spans financial messaging, regulatory data, and critical infrastructure.
 
