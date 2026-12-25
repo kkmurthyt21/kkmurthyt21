@@ -1,8 +1,8 @@
 # Krishna Kandi
 
-**Software architect and author · Distributed systems · Financial messaging**
+**Senior Software Engineer and author · Distributed systems · Financial messaging**
 
-I’ve spent 20+ years building distributed systems. My work spans financial messaging, regulatory data, and critical infrastructure. I’m exploring how AI agents can recover from failures while keeping every decision traceable.
+I’ve spent 20+ years building distributed systems. I previously worked as a Software Architect. My work spans financial messaging, regulatory data, and critical infrastructure. I’m exploring how AI agents can recover from failures while keeping every decision traceable.
 
 ## When AI agents retry
 
